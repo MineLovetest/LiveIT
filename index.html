@@ -1,5 +1,5 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MineLove</title>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LiveIT</title>
 <style>
 *{box-sizing:border-box}body{margin:0;overflow:hidden;font:14px Arial;background:#87ceeb}canvas{display:block}
 #hud{position:fixed;top:12px;left:12px;color:white;background:#17221dcc;padding:12px;border-radius:12px;line-height:1.6}
@@ -12,13 +12,13 @@
 h1{color:#b9ff9d;font-size:42px;margin:0}button{padding:12px 20px;border:0;border-radius:9px;background:#9ce879;font-weight:bold;cursor:pointer}
 #mode{position:fixed;right:12px;top:12px}
 </style></head><body>
-<div id="hud">💚 <b>MineLove</b><br>WASD: move · Mouse: look<br>Left click: break · Right click: place<br>Space: jump · 1–6: choose block<br><span id="status">Creative mode</span></div>
+<div id="hud">💚 <b>LiveIT</b><br>WASD: move · Mouse: look<br>Left click: break · Right click: place<br>Space: jump · 1–6: choose block<br><span id="status">Creative mode</span></div>
 <button id="mode">Switch to Survival</button><div id="cross">+</div><div id="bar"></div>
-<div id="start"><div id="card"><h1>MineLove</h1><p>Explore a huge 101 × 101 block world!</p><p>Explore forests, rocky areas and a pond.<br>WASD to move · Mouse to look<br>Left click to mine · Right click to build</p><button id="play">PLAY MINELOVE</button></div></div>
+<div id="start"><div id="card"><h1>LiveIT</h1><p>Explore a huge 101 × 101 block world!</p><p>Explore forests, rocky areas and a pond.<br>WASD to move · Mouse to look<br>Left click to mine · Right click to build</p><button id="play">PLAY MINELOVE</button></div></div>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script>
 (()=>{
-if(!window.THREE){document.getElementById('card').innerHTML='<h1>MineLove</h1><p>Internet connection needed to load the 3D engine. Refresh and try again.</p>';return}
+if(!window.THREE){document.getElementById('card').innerHTML='<h1>LiveIT</h1><p>Internet connection needed to load the 3D engine. Refresh and try again.</p>';return}
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x87ceeb);scene.fog=new THREE.Fog(0x87ceeb,25,65);
 const camera=new THREE.PerspectiveCamera(75,innerWidth/innerHeight,.1,200);
 const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;document.body.appendChild(renderer.domElement);
